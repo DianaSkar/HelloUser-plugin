@@ -1,0 +1,15 @@
+<idea-plugin>
+    <id>com.tracker.tracker</id>
+    <name>HelloUser</name>
+    <vendor email="dianaskarga@yandex.ru">Your Name</vendor>
+
+    <actions>
+        <action
+                id="com.hello.HelloAction"
+                class="com.hello.HelloAction"
+                text="Сказать Привет"
+                description="Показывает приветствие пользователю">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>
